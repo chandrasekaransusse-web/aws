@@ -1,0 +1,4 @@
+{
+  "weight": { "value": 2.5, "unit": "kg", "source_doc": "sample-spec.csv" },
+  "voltage": { "value": 120, "unit": "V", "source_doc": "sample-spec.csv" }
+}
