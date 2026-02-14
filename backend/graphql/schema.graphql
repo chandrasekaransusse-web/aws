@@ -1,0 +1,38 @@
+type Query {
+  listProducts(limit: Int = 20): [Product!]!
+  getProduct(productId: ID!): Product
+}
+
+type Mutation {
+  createProduct(input: CreateProductInput!): Product!
+  startIngestionJob(productId: ID!): Job!
+}
+
+type Product {
+  tenant_id: ID!
+  product_id: ID!
+  title: String!
+  marketplace: String!
+  language: String!
+  created_at: AWSDateTime!
+}
+
+type Job {
+  tenant_id: ID!
+  job_id: ID!
+  product_id: ID!
+  job_type: String!
+  status: String!
+  created_at: AWSDateTime!
+}
+
+input CreateProductInput {
+  title: String!
+  marketplace: String!
+  language: String!
+}
+
+schema {
+  query: Query
+  mutation: Mutation
+}

@@ -1,0 +1,15 @@
+{
+  "draft_id": "string",
+  "tenant_id": "string",
+  "product_id": "string",
+  "modules": [
+    {
+      "module_type": "STANDARD_SINGLE_IMAGE_HIGHLIGHTS",
+      "slots": {},
+      "selected_assets": [],
+      "copy": {},
+      "evidence": []
+    }
+  ],
+  "flags": []
+}
